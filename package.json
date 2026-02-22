@@ -20,7 +20,7 @@
     "dotenv": "^8.2.0",
     "express": "^4.17.1",
     "express-flash": "0.0.2",
-    "express-handlebars": "^3.1.0",
+    "express-handlebars": "^8.0.6",
     "express-session": "^1.17.0",
     "express-validator": "^6.4.0",
     "handlebars-helpers": "^0.10.0",
@@ -30,7 +30,7 @@
     "passport-local": "^1.0.0",
     "react": "^16.13.1",
     "react-dom": "^16.13.1",
-    "webpack": "^4.42.1",
+    "webpack": "^5.105.2",
     "webpack-cli": "^3.3.11"
   }
 }
