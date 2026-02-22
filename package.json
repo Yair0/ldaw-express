@@ -30,7 +30,7 @@
     "passport-local": "^1.0.0",
     "react": "^16.13.1",
     "react-dom": "^16.13.1",
-    "webpack": "^4.42.1",
+    "webpack": "^5.105.2",
     "webpack-cli": "^3.3.11"
   }
 }
